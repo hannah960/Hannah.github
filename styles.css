@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  background-color: #F2F2F2;
+  font-family: Arial, sans-serif;
+  height: 100%;
+  
+}
+h1, h2, h3, h4, h5, h6{
+	font-family: Montserrat, sans-serif;
+}	
+.main-nav{
+	background-color: #1A4F9E;
+	list-style: none;
+	padding: 15px 30px;
+	display: flex;
+	justify-content: space-around;
+	margin: 0;
+}
+.main-nav li a{
+	text-decoration: underline;
+	font-weight: bold;
+	color: white;
+	padding: 8px 12px;
+	border-radius: 5px;
+	
+}
+.main-nav li a:hover{
+	background-color:#FF4500;
+    color: white;	
+}
+
+h1{
+   background-color:#1A4F9E ;
+   color: white;
+   margin: 0;
+   padding: 20px;
+   text-align: left;
+}
+h3{
+	color:#1A4F9E;
+}
+.welcome-section, .about-section, .register-section, .login-section, .programs-section, .apply-section, .testimonials-section, .contact-section {
+	display: flex;
+	justify-content: space-between;
+	padding: 20px;
+	background-color: #FFFFFF;
+	margin: 20px auto;
+	border-radius: 10px;
+}
+.welcome-text, .about-text, .register-text, .login-text, .programs-text, .apply-text, .testimonials-text, .contact-text, .faq-text{
+	width: 60%;
+}
+.programs,  .testimonials-grid {
+	display: flex;
+	justify-content: space-between;
+	width: 90%;
+	margin: 0 auto 40px auto;	
+	gap: 20px;
+}
+.program-box, .programs-box, .testimonials-box{
+	flex: 1;
+	padding: 20px;
+	background-color: #FFFFFF;
+	text-align: center;
+	border-radius: 10px;
+	margin: 10px;
+	border: 3px solid;
+	min-height: 100px;
+}
+
+.register-login-link{
+	text-align: center;
+	margin:40px 0;
+	text-decoration: underline;
+	font-weight:bold;
+}
+.stars{
+	font-size: 20px;
+	color:gold;
+	margin-top:10px;
+}
+.contact-info {
+  background-color: #FFFFFF;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+}
+.contact-info h3 {
+  margin-top: 20px;
+  margin-bottom: 5px;
+  color: #1A4F9E;
+}
+.contact-form, .login-section, .register-text{
+	background-color: #FFFFFF;
+	border: 1px solid black;
+	padding: 5px;
+}
+
+
+.register-section h2 {
+  width: 40%;
+}
+
+.register-section form {
+  width: 45%;
+}
+.apply-text{
+	border: 1px solid black;
+	text-align: center;
+}
+ .apply-section form{
+	 margin: 0 auto;
+ }
+ .faq-section{
+	background-color: #FFFFFF;
+	 padding: 20px;
+ }	
+ 
+footer{
+  background-color: #0D2A57;
+  color: white;
+  text-align: center;
+  padding: 20px 0; 
+  clear: both;
+ 
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head> 
+  <title> Ministry of Education- Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  </head>
+ <body> 
+<h1> Ministry of Education </h1>
+  <nav>
+   <ul class="main-nav">
+   <li> <a href="index.html">Home</a> </li>
+   <li> <a href="about.html">About</a> </li>
+   <li> <a href="register.html">Register/Login</a> </li>
+   <li> <a href="programs.html">Programs</a> </li> 
+   <li> <a href="apply.html">ApplyOnline</a> </li>
+   <li> <a href="testimonials.html">Testimonials</a> </li>
+   <li> <a href="contact.html">Contact</a> </li>
+   <li> <a href="faq.html">FAQ</a> </li>
+   </ul>
+   </nav>
+ <main>
+ <section class="register-section">
+ <div class="register-text">
+ <h2>Registration form</h2>
+ <form action="thankyou.html" method="post">
+ <fieldset>
+ <legend>Personal Information</legend> <br>
+ <label for="firstname">First Name:</label> <input type="text" id="firstname" placeholder="John" required><br><br>
+  <label for="lastname">Last Name:</label> <input type="text" id="lastname" placeholder="Doe" required><br><br>
+  <label for="dob">Date of Birth:</label> <input type="date" id="dob"  required><br><br>
+  <label for="tel">Phone Number:</label> <input type="tel" id="tel" placeholder="(868)123-456" required><br><br>
+  </fieldset> <br>
+  
+  <fieldset>
+  <legend> Account Details</legend> <br>
+  <label for="email">Email Address:</label> <input type="email" id="email" placeholder="ministryofeducation@edu.tt" required><br><br>
+ <label for="username">Username:</label> <input type="text" id="username" placeholder="Jdoe123" required><br><br>
+ <label for="password">Password:</label> <input type="password" id="password" placeholder="min 8 characters" required><br><br>
+   <label for="password">Confirm Password:</label> <input type="password" id="password" placeholder="min 8 characters" required><br><br>
+	<input type="submit" value= "Register">
+	<input type="reset" value= "Reset"> 
+	</form>
+</fieldset>
+</section>
+<section class="login-section">
+<div class="login-text">
+<h2>Login Form</h2>
+<form>
+<label for="username">Username:</label> <input type="text" id="firstname"  required><br><br>
+<label for="password">Password:</label> <input type="password" id="password" required><br><br>
+<input type="submit" value= "Login">
+	<input type="reset" value= "Reset"> 
+</form>
+</section>
+<section class="register-login-link">
+ <p><a href="register.html">Register/Login here</a></p>
+ </section>
+</main>
+<footer>&copy; 2025 Ministry of Education| All rights reserved | Privacy Policy | Terms of Service.  </footer>
+</body>
+</html>
